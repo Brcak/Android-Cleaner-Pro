@@ -418,6 +418,20 @@ public partial class MainWindow : Window
         new LogcatWindow(_adb, device.Serial) { Owner = this }.ShowDialog();
     }
 
+    private void SmartDiagnosis_Click(object sender, RoutedEventArgs e)
+    {
+        if (_busy) return;
+        if (SelectedDevice is not { State: "device" } phone)
+        {
+            MessageBox.Show(this,
+                "Connect an Android phone with USB debugging authorized, then choose Find Phone. " +
+                "Use Connection Help if the phone is not detected or is unauthorized.",
+                "Smart Diagnosis", MessageBoxButton.OK, MessageBoxImage.Information);
+            return;
+        }
+        new SmartDiagnosisWindow(_adb, phone) { Owner = this }.ShowDialog();
+    }
+
     private void Adware_Click(object sender, RoutedEventArgs e)
     {
         NavigateTo(NavigationPage.Security);
