@@ -37,6 +37,7 @@
                 <MenuItem Header="_Connection Help..." Click="ConnectionRecovery_Click"/>
             </MenuItem>
             <MenuItem Header="_Tools">
+                <MenuItem Header="_Smart Diagnosis..." Click="SmartDiagnosis_Click"/>
                 <MenuItem Header="_Scan for Suspicious Apps..." Click="Adware_Click"/>
                 <MenuItem Header="_Installed Apps" Click="InventoryNav_Click"/>
                 <MenuItem Header="_Hazard App Database..." Click="HazardDatabase_Click"/>
@@ -63,7 +64,7 @@
         <Border Background="#132237" BorderBrush="#28405B" BorderThickness="0,0,0,1" Padding="12,9">
             <WrapPanel Orientation="Horizontal">
                 <Button Content="Find Phone" Click="Refresh_Click" ToolTip="Look for an authorized Android phone" Background="#334155" Padding="14,9"/>
-                <Button Content="Scan for Problems" Click="Adware_Click" ToolTip="Scan for suspicious app behavior" Background="#0F766E" Padding="14,9"/>
+                <Button Content="Start Smart Diagnosis" Click="SmartDiagnosis_Click" ToolTip="Run a guided phone health and security scan" Background="#0F766E" Padding="14,9"/>
                 <Button Content="Installed Apps" Click="InventoryNav_Click" Background="#334155" Padding="14,9"/>
                 <Button Content="Repair Report" Click="RepairCases_Click" Background="#334155" Padding="14,9"/>
                 <Button Content="Connection Help" Click="ConnectionRecovery_Click" Background="#334155" Padding="14,9"/>
@@ -212,7 +213,7 @@
                      Foreground="#B2C5DC" TextWrapping="Wrap" FontSize="14" Margin="0,0,0,20"/>
           <WrapPanel>
             <Button Content="1  Find Phone" Click="Refresh_Click" Padding="19,13" Background="#2563EB" Margin="0,0,10,10"/>
-            <Button Content="2  Scan for Problems" Click="Adware_Click" Padding="19,13" Background="#0F766E" Margin="0,0,10,10"/>
+            <Button Content="2  Smart Diagnosis" Click="SmartDiagnosis_Click" Padding="19,13" Background="#0F766E" Margin="0,0,10,10"/>
             <Button Content="3  View Installed Apps" Click="InventoryNav_Click" Padding="19,13" Background="#334155" Margin="0,0,10,10"/>
           </WrapPanel>
           <Border Background="#102035" CornerRadius="9" Padding="15" Margin="0,12,0,13">
@@ -274,9 +275,10 @@
           <TextBlock Text="Review third-party app permissions, unusual installation sources, overlays and advertising-related indicators. Capturing a foreground window while an ad is visible can provide another clue."
                      TextWrapping="Wrap" Foreground="#A9BED8" Margin="0,0,0,20"/>
           <WrapPanel>
+            <Button Content="Smart Diagnosis" Background="#0F766E" Click="SmartDiagnosis_Click" Padding="18,12"/>
             <Button Content="Open Hazard Database" Background="#334155" Click="HazardDatabase_Click" Padding="18,12"/>
             <Button Content="View Advanced Diagnostics" Background="#334155" Click="AdvancedNav_Click" Padding="18,12"/>
-            <Button Content="Start Security Scan" Background="#0F766E"
+            <Button Content="Start Detailed Security Scan" Background="#0F766E"
                     Click="Adware_Click" Padding="18,12"/>
             <Button Content="Connection Help" Background="#334155"
                     Click="ConnectionRecovery_Click" Padding="18,12"/>
