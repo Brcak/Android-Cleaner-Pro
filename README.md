@@ -16,6 +16,7 @@ The app checks for newer published GitHub Releases on startup. You can also use 
 The main window now includes a conventional **File / Device / Tools / Help** menu and a quick-access toolbar for refreshing phones, phone information, adware diagnostics, Settings, update checks and About. **Tools → Settings** lets technicians choose whether to check for updates at launch and optionally use a custom ADB executable. Preferences are saved per Windows user in `%LOCALAPPDATA%\\AndroidCleanerPro\\settings.json`; the default continues to use bundled ADB. **Help → About** displays the installed version, .NET runtime, and project links. See [Settings and navigation](docs/SETTINGS_AND_MENUS.md).
 
 ## Features
+- **Smart Diagnosis**: one-click guided app and device security/health triage, offline per-phone before/after baseline snapshots, prioritized review findings, and printable HTML diagnosis reports ([guide](docs/SMART_DIAGNOSIS.md)).
 - Device discovery and connection status
 - **Connection Recovery**: read-only troubleshooting for ADB unauthorized/offline/recovery/sideload and Fastboot, safe ADB-server restart, and Safe Mode guidance for malware-blocked phones ([guide](docs/CONNECTION_RECOVERY.md)). Does not force authorization or bypass debugging security.
 - Phone manufacturer/model, Android version, battery and storage data (when available over ADB)
